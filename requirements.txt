@@ -1,0 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.3.0
+gymnasium[atari,accept-rom-license]==0.29.1
+ale-py==0.8.1
+numpy<2
+opencv-python-headless
+imageio
+tensorboard
+tqdm
